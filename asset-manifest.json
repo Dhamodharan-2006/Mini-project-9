@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Mini-project-9/static/css/main.efc72053.css",
+    "main.js": "/Mini-project-9/static/js/main.cf124731.js",
+    "static/js/453.042f6385.chunk.js": "/Mini-project-9/static/js/453.042f6385.chunk.js",
+    "index.html": "/Mini-project-9/index.html",
+    "main.efc72053.css.map": "/Mini-project-9/static/css/main.efc72053.css.map",
+    "main.cf124731.js.map": "/Mini-project-9/static/js/main.cf124731.js.map",
+    "453.042f6385.chunk.js.map": "/Mini-project-9/static/js/453.042f6385.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.efc72053.css",
+    "static/js/main.cf124731.js"
+  ]
+}
